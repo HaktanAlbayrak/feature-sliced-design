@@ -1,0 +1,353 @@
+{
+  "users": [
+    {
+      "id": "123",
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "password": "password"
+    },
+    {
+      "id": "456",
+      "name": "Jane Smith",
+      "email": "jane.smith@example.com",
+      "password": "password"
+    }
+  ],
+  "articles": [
+    {
+      "id": "1",
+      "title": "Test",
+      "body": "Feature-Sliced Design is a methodology for structuring applications..."
+    },
+    {
+      "id": "2",
+      "title": "React Redux Best Practices",
+      "body": "Using Redux with React can be simplified by following best practices...",
+      "authorId": "456"
+    },
+    {
+      "id": "3",
+      "title": "State Management in Modern Web Apps",
+      "body": "State management is crucial for building scalable web applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "4",
+      "title": "Building Scalable Applications with React",
+      "body": "Scalability in React applications can be achieved through various techniques...",
+      "authorId": "456"
+    },
+    {
+      "id": "5",
+      "title": "Introduction to TypeScript",
+      "body": "TypeScript is a superset of JavaScript that adds static types...",
+      "authorId": "123"
+    },
+    {
+      "id": "6",
+      "title": "Advanced React Patterns",
+      "body": "In this article, we will explore advanced patterns in React...",
+      "authorId": "456"
+    },
+    {
+      "id": "7",
+      "title": "Understanding Redux Middleware",
+      "body": "Middleware is a key concept in Redux that allows for extending its capabilities...",
+      "authorId": "123"
+    },
+    {
+      "id": "8",
+      "title": "Building Forms with React Hook Form",
+      "body": "React Hook Form is a library for managing form state in React...",
+      "authorId": "456"
+    },
+    {
+      "id": "9",
+      "title": "Optimizing Performance in React",
+      "body": "Performance optimization is crucial for building fast React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "10",
+      "title": "Deploying React Applications",
+      "body": "In this article, we will cover the steps to deploy a React application...",
+      "authorId": "456"
+    },
+    {
+      "id": "11",
+      "title": "Testing React Applications",
+      "body": "Testing is an essential part of the development process in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "12",
+      "title": "React Context API Explained",
+      "body": "The Context API is a powerful feature in React for managing global state...",
+      "authorId": "456"
+    },
+    {
+      "id": "13",
+      "title": "Understanding React Hooks",
+      "body": "Hooks are a new addition in React that allow you to use state and other features without writing a class...",
+      "authorId": "123"
+    },
+    {
+      "id": "14",
+      "title": "Building Responsive UIs with CSS-in-JS",
+      "body": "CSS-in-JS is a popular approach for styling React components...",
+      "authorId": "456"
+    },
+    {
+      "id": "15",
+      "title": "Integrating APIs in React Applications",
+      "body": "In this article, we will explore how to integrate APIs into React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "16",
+      "title": "React Router: Navigation Made Easy",
+      "body": "React Router is a powerful library for managing navigation in React applications...",
+      "authorId": "456"
+    },
+    {
+      "id": "17",
+      "title": "State Management with MobX",
+      "body": "MobX is an alternative to Redux for state management in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "18",
+      "title": "Building Custom Hooks in React",
+      "body": "Custom hooks allow you to extract component logic into reusable functions...",
+      "authorId": "456"
+    },
+    {
+      "id": "19",
+      "title": "React Performance Optimization Techniques",
+      "body": "There are several techniques to optimize performance in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "20",
+      "title": "Understanding React's Virtual DOM",
+      "body": "The Virtual DOM is a key concept in React that improves performance...",
+      "authorId": "456"
+    },
+    {
+      "id": "15",
+      "title": "Integrating APIs in React Applications",
+      "body": "In this article, we will explore how to integrate APIs into React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "16",
+      "title": "React Router: Navigation Made Easy",
+      "body": "React Router is a powerful library for managing navigation in React applications...",
+      "authorId": "456"
+    },
+    {
+      "id": "17",
+      "title": "State Management with MobX",
+      "body": "MobX is an alternative to Redux for state management in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "18",
+      "title": "Building Custom Hooks in React",
+      "body": "Custom hooks allow you to extract component logic into reusable functions...",
+      "authorId": "456"
+    },
+    {
+      "id": "19",
+      "title": "React Performance Optimization Techniques",
+      "body": "There are several techniques to optimize performance in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "20",
+      "title": "Understanding React's Virtual DOM",
+      "body": "The Virtual DOM is a key concept in React that improves performance...",
+      "authorId": "456"
+    },
+    {
+      "id": "15",
+      "title": "Integrating APIs in React Applications",
+      "body": "In this article, we will explore how to integrate APIs into React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "16",
+      "title": "React Router: Navigation Made Easy",
+      "body": "React Router is a powerful library for managing navigation in React applications...",
+      "authorId": "456"
+    },
+    {
+      "id": "17",
+      "title": "State Management with MobX",
+      "body": "MobX is an alternative to Redux for state management in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "18",
+      "title": "Building Custom Hooks in React",
+      "body": "Custom hooks allow you to extract component logic into reusable functions...",
+      "authorId": "456"
+    },
+    {
+      "id": "19",
+      "title": "React Performance Optimization Techniques",
+      "body": "There are several techniques to optimize performance in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "20",
+      "title": "Understanding React's Virtual DOM",
+      "body": "The Virtual DOM is a key concept in React that improves performance...",
+      "authorId": "456"
+    },
+    {
+      "id": "15",
+      "title": "Integrating APIs in React Applications",
+      "body": "In this article, we will explore how to integrate APIs into React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "16",
+      "title": "React Router: Navigation Made Easy",
+      "body": "React Router is a powerful library for managing navigation in React applications...",
+      "authorId": "456"
+    },
+    {
+      "id": "17",
+      "title": "State Management with MobX",
+      "body": "MobX is an alternative to Redux for state management in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "18",
+      "title": "Building Custom Hooks in React",
+      "body": "Custom hooks allow you to extract component logic into reusable functions...",
+      "authorId": "456"
+    },
+    {
+      "id": "19",
+      "title": "React Performance Optimization Techniques",
+      "body": "There are several techniques to optimize performance in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "20",
+      "title": "Understanding React's Virtual DOM",
+      "body": "The Virtual DOM is a key concept in React that improves performance...",
+      "authorId": "456"
+    },
+    {
+      "id": "15",
+      "title": "Integrating APIs in React Applications",
+      "body": "In this article, we will explore how to integrate APIs into React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "16",
+      "title": "React Router: Navigation Made Easy",
+      "body": "React Router is a powerful library for managing navigation in React applications...",
+      "authorId": "456"
+    },
+    {
+      "id": "17",
+      "title": "State Management with MobX",
+      "body": "MobX is an alternative to Redux for state management in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "18",
+      "title": "Building Custom Hooks in React",
+      "body": "Custom hooks allow you to extract component logic into reusable functions...",
+      "authorId": "456"
+    },
+    {
+      "id": "19",
+      "title": "React Performance Optimization Techniques",
+      "body": "There are several techniques to optimize performance in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "20",
+      "title": "Understanding React's Virtual DOM",
+      "body": "The Virtual DOM is a key concept in React that improves performance...",
+      "authorId": "456"
+    },
+    {
+      "id": "15",
+      "title": "Integrating APIs in React Applications",
+      "body": "In this article, we will explore how to integrate APIs into React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "16",
+      "title": "React Router: Navigation Made Easy",
+      "body": "React Router is a powerful library for managing navigation in React applications...",
+      "authorId": "456"
+    },
+    {
+      "id": "17",
+      "title": "State Management with MobX",
+      "body": "MobX is an alternative to Redux for state management in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "18",
+      "title": "Building Custom Hooks in React",
+      "body": "Custom hooks allow you to extract component logic into reusable functions...",
+      "authorId": "456"
+    },
+    {
+      "id": "19",
+      "title": "React Performance Optimization Techniques",
+      "body": "There are several techniques to optimize performance in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "20",
+      "title": "Understanding React's Virtual DOM",
+      "body": "The Virtual DOM is a key concept in React that improves performance...",
+      "authorId": "456"
+    },
+    {
+      "id": "15",
+      "title": "Integrating APIs in React Applications",
+      "body": "In this article, we will explore how to integrate APIs into React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "16",
+      "title": "React Router: Navigation Made Easy",
+      "body": "React Router is a powerful library for managing navigation in React applications...",
+      "authorId": "456"
+    },
+    {
+      "id": "17",
+      "title": "State Management with MobX",
+      "body": "MobX is an alternative to Redux for state management in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "18",
+      "title": "Building Custom Hooks in React",
+      "body": "Custom hooks allow you to extract component logic into reusable functions...",
+      "authorId": "456"
+    },
+    {
+      "id": "19",
+      "title": "React Performance Optimization Techniques",
+      "body": "There are several techniques to optimize performance in React applications...",
+      "authorId": "123"
+    },
+    {
+      "id": "20",
+      "title": "Understanding React's Virtual DOM",
+      "body": "The Virtual DOM is a key concept in React that improves performance...",
+      "authorId": "456"
+    }
+  ]
+}
