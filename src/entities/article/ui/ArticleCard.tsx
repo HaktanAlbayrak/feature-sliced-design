@@ -13,7 +13,7 @@ export const ArticleCard = ({ article, children }: ArticleCardProps) => {
       <h2 className="text-2xl font-bold">
         <Link to={`/articles/${article.id}`}>{article.title}</Link>
       </h2>
-      <p className="text-muted-foreground">{article.body?.slice(0, 100)}...</p>
+      <p className="text-muted-foreground">{article.body?.slice(0, 100)}</p>
       <div className="mt-4 flex justify-between items-center">{children}</div>
     </div>
   );
